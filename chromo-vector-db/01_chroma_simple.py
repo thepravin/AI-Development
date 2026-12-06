@@ -23,4 +23,4 @@ result = zorvex_collection.query(
     n_results=1
 )
 
-print(result)
+print(result["documents"])
